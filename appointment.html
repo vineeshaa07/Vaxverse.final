@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Appointment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="appointment-container">
+<section class="appointment-card">
+
+<h2 class="section-title">
+Book Vaccination Appointment
+</h2>
+
+<form id="appointmentForm">
+
+<input type="text"
+placeholder="Child Name"
+required>
+
+<input type="text"
+placeholder="Parent Name"
+required>
+
+<input type="number"
+placeholder="Age"
+required>
+
+<select required> 
+
+
+
+<option>Select Vaccine</option>
+
+
+<option>Polio Vaccine</option>
+
+
+<option>BCG Vaccine</option>
+
+
+<option>Hepatitis B</option>
+
+
+<option>MMR Vaccine</option>
+
+
+<option>COVID-19 Vaccine</option>
+
+
+</select>
+
+<input type="date" required>
+
+<input type="time" required>
+
+<button  type="submit">
+Book Appointment
+</button>
+
+</form>
+
+<p id="successMessage"></p>
+
+</section>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

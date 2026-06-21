@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VaxVerse - Vaccination Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-shield-virus"></i> VaxVerse
+</div>
+
+<div class="live-date-time" id="live-clock-widget">
+<i class="fa-solid fa-clock"></i> <span id="live-clock-time">Loading...</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#vaccines">Vaccines</a></li>
+<li><a href="./appointment.html"> Book Appointment</a></li>
+<li><a href="tracker.html">Tracker</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Protect Every Life Through Timely Vaccination</h1>
+
+<p>
+Track vaccinations, schedule appointments,
+and keep children protected with VaxVerse.
+</p>
+
+<div class="hero-buttons">
+<a href="./appointment.html" class="btn">Book Appointment</a>
+<a href="#vaccines" class="btn secondary">Learn More</a>
+</div>
+
+</div>
+
+<div class="hero-image">
+<i class="fa-solid fa-syringe"></i>
+</div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+<div class="stat-card">
+<h2 class="counter">5000+</h2>
+<p>Total Vaccinations</p>
+</div>
+
+<div class="stat-card">
+<h2 class="counter">350+</h2>
+<p>Today's Appointments</p>
+</div>
+
+<div class="stat-card">
+<h2 class="counter">25</h2>
+<p>Vaccines Available</p>
+</div>
+
+<div class="stat-card">
+<h2 class="counter">1200+</h2>
+<p>Children Registered</p>
+</div>
+
+</section>
+
+<!-- Quick Action Panel -->
+<section class="quick-actions-section">
+  <h2 class="section-title">Quick Actions</h2>
+  <div class="quick-actions-container">
+    <a href="./appointment.html" class="action-card">
+      <i class="fa-solid fa-calendar-check"></i>
+      <h3>Book Appointment</h3>
+      <p>Schedule a vaccine dose online</p>
+    </a>
+    <a href="tracker.html" class="action-card">
+      <i class="fa-solid fa-chart-line"></i>
+      <h3>View Tracker</h3>
+      <p>Check vaccination progress</p>
+    </a>
+    <a href="dashboard.html" class="action-card">
+      <i class="fa-solid fa-gauge"></i>
+      <h3>Dashboard</h3>
+      <p>Access registered child profiles</p>
+    </a>
+    <a href="certificate.html" class="action-card">
+      <i class="fa-solid fa-file-pdf"></i>
+      <h3>Download Certificate</h3>
+      <p>Get official vaccination proof</p>
+    </a>
+  </div>
+</section>
+
+<!-- Vaccines -->
+
+<section id="vaccines" class="vaccines">
+
+<h2 class="section-title">
+Available Vaccines
+</h2>
+
+<div class="search-container">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input type="text" id="vaccineSearch" placeholder="Search vaccines by name or age group...">
+</div>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-shield-virus"></i>
+<h3>Polio Vaccine</h3>
+<p>Age Group: Birth to 5 Years</p>
+<p>Protects against Polio.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-syringe"></i>
+<h3>BCG Vaccine</h3>
+<p>Age Group: Birth</p>
+<p>Prevents Tuberculosis.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-heart-pulse"></i>
+<h3>Hepatitis B</h3>
+<p>Age Group: Newborn</p>
+<p>Prevents liver infection.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-kit-medical"></i>
+<h3>MMR Vaccine</h3>
+<p>Age Group: 9 Months+</p>
+<p>Protection from Measles, Mumps & Rubella.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-virus-covid"></i>
+<h3>COVID-19 Vaccine</h3>
+<p>Age Group: As Recommended</p>
+<p>Reduces severe illness.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Timeline -->
+
+<section class="timeline-section">
+
+<h2 class="section-title">
+Vaccination Timeline
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">Birth</div>
+<div class="timeline-item">6 Weeks</div>
+<div class="timeline-item">10 Weeks</div>
+<div class="timeline-item">14 Weeks</div>
+<div class="timeline-item">9 Months</div>
+<div class="timeline-item">16 Months</div>
+
+</div>
+</section>
+
+<section class="inventory">
+    <h2>Vaccine Inventory Management</h2>
+
+    <div class="inventory-container">
+
+        <div class="inventory-card">
+            <h3>Polio Vaccine</h3>
+            <p>Available Stock: 500 Doses</p>
+            <p>Status: In Stock</p>
+        </div>
+
+        <div class="inventory-card">
+            <h3>BCG Vaccine</h3>
+            <p>Available Stock: 250 Doses</p>
+            <p>Status: In Stock</p>
+        </div>
+
+        <div class="inventory-card">
+            <h3>MMR Vaccine</h3>
+            <p>Available Stock: 50 Doses</p>
+            <p>Status: Low Stock</p>
+        </div>
+
+        <div class="inventory-card">
+            <h3>COVID-19 Vaccine</h3>
+            <p>Available Stock: 700 Doses</p>
+            <p>Status: In Stock</p>
+        </div>
+
+    </div>
+    <section class="inventory">
+    <h2>Inventory Management</h2>
+    <p>Polio Vaccine - 500 Doses</p>
+    <p>BCG Vaccine - 250 Doses</p>
+    <p>MMR Vaccine - 50 Doses</p>
+</section>
+
+</section>
+<!-- Vaccination Centers -->
+
+<!-- Emergency -->
+
+<section class="emergency">
+
+<h2 class="section-title">
+Emergency Healthcare
+</h2>
+<div class="emergency-card">
+
+    <h2>🚑 Emergency Ambulance Service</h2>
+
+    <p><strong>Emergency Number:</strong> 108</p>
+
+    <p><strong>Nearest Hospital:</strong> City Health Center</p>
+
+    <p>
+        24/7 emergency healthcare support available for children
+        and vaccination-related assistance.
+    </p>
+
+    <button class="emergency-btn"
+    onclick="callEmergency()">
+        Call Emergency
+    </button>
+
+</div>
+
+</section>
+
+<!-- Health Awareness Tips -->
+<section class="health-tips-section">
+  <h2 class="section-title">Vaccination & Health Tips</h2>
+  <div class="tips-container">
+    <div class="tip-card">
+      <div class="tip-icon"><i class="fa-solid fa-hand-holding-droplet"></i></div>
+      <h3>Stay Hydrated</h3>
+      <p>Ensure your child drinks plenty of water before and after receiving any vaccine dose to prevent dizziness and keep their body active.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon"><i class="fa-solid fa-temperature-half"></i></div>
+      <h3>Monitor Post-Vaccine Fever</h3>
+      <p>Mild fever or soreness at the injection site is normal. Use pediatrician-recommended fever relief if needed and let your child rest.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon"><i class="fa-solid fa-calendar-days"></i></div>
+      <h3>Stick to the Schedule</h3>
+      <p>Timely vaccinations guarantee maximum protection. Set calendar reminders or check VaxVerse tracker for upcoming immunization dates.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Parent Testimonials -->
+<section class="testimonials-section">
+  <h2 class="section-title">Parent Testimonials</h2>
+  <div class="testimonials-container">
+    <div class="testimonial-card">
+      <div class="testimonial-rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <p class="testimonial-text">"VaxVerse made tracking my son's vaccination schedule incredibly simple. The automated reminders and appointment scheduling have saved us so much stress!"</p>
+      <div class="testimonial-user">
+        <i class="fa-solid fa-user-circle"></i>
+        <div>
+          <h4>Priya Sharma</h4>
+          <p>Mother of Aarav (2 Years)</p>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <p class="testimonial-text">"Downloading the vaccination certificate was instant. Highly recommend this system to all parents who want a digital, hassle-free record."</p>
+      <div class="testimonial-user">
+        <i class="fa-solid fa-user-circle"></i>
+        <div>
+          <h4>Rajesh Kumar</h4>
+          <p>Father of Diya (1 Year)</p>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <p class="testimonial-text">"Extremely user-friendly dashboard. Love the clean glassmorphic design and ease of finding local vaccination centers."</p>
+      <div class="testimonial-user">
+        <i class="fa-solid fa-user-circle"></i>
+        <div>
+          <h4>Anjali Patel</h4>
+          <p>Mother of Kabir (4 Years)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+ <section id="faq" id="faq">
+
+<div class="faq-container">
+
+<div class="faq-item">
+<h3>💉 Why are vaccines important?</h3>
+<p>Vaccines protect children from serious diseases and improve community health.</p>
+</div>
+
+<div class="faq-item">
+<h3>🩺 Are vaccines safe?</h3>
+<p>Yes. Vaccines are thoroughly tested and monitored for safety.</p>
+</div>
+
+<div class="faq-item">
+<h3>👶 When should my child get vaccinated?</h3>
+<p>Follow the recommended vaccination schedule from birth onwards.</p>
+</div>
+
+<div class="faq-item">
+<h3>📅 How do I book an appointment?</h3>
+<p>Use the appointment booking section and choose your preferred date and time.</p>
+</div>
+
+</div>
+ </section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+<div class="contact-container">
+
+<div class="contact-card">
+
+<h2>📞 Contact Us</h2>
+
+<p>Have questions about vaccinations? Reach out to us.</p>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<textarea placeholder="Your Message" rows="5" required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+<div class="contact-info">
+
+<p>📱 Phone: +91 98765 43210</p>
+
+<p>📧 Email: support@vaxverse.com</p>
+
+<p>📍 Location: Chennai, Tamil Nadu</p>
+
+</div>
+
+</div>
+
+</div>
+<!-- Footer -->
+
+<footer>
+
+<h3>VaxVerse</h3>
+
+<p>
+Smart Vaccination Management System
+</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-linkedin"></i>
+
+</div>
+
+<p>
+© 2026 VaxVerse. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

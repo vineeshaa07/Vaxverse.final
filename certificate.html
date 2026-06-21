@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VaxVerse - Vaccination Certificate</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+<div class="logo">
+<i class="fa-solid fa-shield-virus"></i> VaxVerse
+</div>
+
+<div class="live-date-time" id="live-clock-widget">
+<i class="fa-solid fa-clock"></i> <span id="live-clock-time">Loading...</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html#home">Home</a></li>
+<li><a href="index.html#vaccines">Vaccines</a></li>
+<li><a href="./appointment.html"> Book Appointment</a></li>
+<li><a href="tracker.html">Tracker</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+<li><a href="index.html#faq">FAQ</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+</nav>
+
+<!-- Certificate Area -->
+<div class="certificate-container">
+    <div class="certificate-card">
+        <div class="certificate-border">
+            <div class="certificate-header">
+                <i class="fa-solid fa-award"></i>
+                <h2>VaxVerse</h2>
+                <p>Official Vaccination Certificate</p>
+            </div>
+            
+            <div class="certificate-body">
+                <p class="cert-to">This is to certify that the child</p>
+                <h3 class="child-name">Aarav</h3>
+                <p class="cert-text">
+                    has successfully received the recommended dose of vaccination listed below in accordance with national health guidelines.
+                </p>
+                
+                <div class="certificate-details">
+                    <div class="cert-detail-item">
+                        <h5>Vaccine Name</h5>
+                        <p>BCG Vaccine</p>
+                    </div>
+                    <div class="cert-detail-item">
+                        <h5>Date Administered</h5>
+                        <p>12 May 2024</p>
+                    </div>
+                    <div class="cert-detail-item">
+                        <h5>Status</h5>
+                        <p style="color: #4ade80;"><i class="fa-solid fa-circle-check"></i> Completed</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="certificate-footer">
+                <div class="cert-signature">
+                    <div class="signature-line"></div>
+                    <p>Medical Officer</p>
+                </div>
+                <div class="cert-signature">
+                    <div class="signature-line"></div>
+                    <p>VaxVerse Authority</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cert-actions">
+            <button class="btn-download" onclick="window.print()">
+                <i class="fa-solid fa-download"></i> Download Certificate
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+<h3>VaxVerse</h3>
+<p>Smart Vaccination Management System</p>
+<div class="social">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-linkedin"></i>
+</div>
+<p>© 2026 VaxVerse. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

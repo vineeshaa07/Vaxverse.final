@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VaxVerse Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+<div class="logo">
+<i class="fa-solid fa-shield-virus"></i> VaxVerse
+</div>
+
+<div class="live-date-time" id="live-clock-widget">
+<i class="fa-solid fa-clock"></i> <span id="live-clock-time">Loading...</span>
+</div>
+<ul class="nav-links">
+<li><a href="index.html#home">Home</a></li>
+<li><a href="index.html#vaccines">Vaccines</a></li>
+<li><a href="./appointment.html"> Book Appointment</a></li>
+<li><a href="tracker.html">Tracker</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="certificate.html">Certificate</a></li>
+<li><a href="index.html#faq">FAQ</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+</nav>
+
+<section>
+
+<h1 class="section-title">
+Vaccination Dashboard
+</h1>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2>5000+</h2>
+<p>Total Vaccinations</p>
+</div>
+
+<div class="stat-card">
+<h2>350+</h2>
+<p>Today's Appointments</p>
+</div>
+
+<div class="stat-card">
+<h2>25</h2>
+<p>Vaccines Available</p>
+</div>
+
+<div class="stat-card">
+<h2>1200+</h2>
+<p>Children Registered</p>
+</div>
+
+</div>
+
+<br><br>
+
+<div class="tracker-card">
+
+<h2>Child Profile</h2>
+
+<p><strong>Name:</strong> Aarav</p>
+
+<p><strong>Age:</strong> 2 Years</p>
+
+<p><strong>Completed:</strong>
+BCG, Polio, Hepatitis B</p>
+
+<p><strong>Pending:</strong>
+MMR Vaccine</p>
+
+<p><strong>Next Due Date:</strong>
+15 July 2026</p>
+
+<div class="progress">
+
+<div class="progress-bar"></div>
+
+</div>
+
+      <!-- Circular Progress Indicator -->
+      <div class="circular-progress-container">
+        <div class="circular-progress">
+          <div class="inner-circle">
+            <span class="percentage">75%</span>
+          </div>
+        </div>
+        <p class="circular-label">Completion Status</p>
+      </div>
+
+      <!-- Vaccination Achievement Badges -->
+      <div class="achievement-badges">
+        <h3>Achievements</h3>
+        <div class="badges-grid">
+          <div class="badge-card" title="On-Time Vaccination">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span>On-Time</span>
+          </div>
+          <div class="badge-card" title="Health Protected">
+            <i class="fa-solid fa-heart-circle-check"></i>
+            <span>Protected</span>
+          </div>
+          <div class="badge-card locked" title="Fully Vaccinated (Locked - MMR Pending)">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Fully Vaxed</span>
+          </div>
+        </div>
+      </div>
+
+</div>
+
+<!-- Appointment History Table -->
+<div class="history-container">
+  <h2><i class="fa-solid fa-clock-rotate-left"></i> Appointment History</h2>
+  <div class="history-table-wrapper">
+    <table class="history-table">
+      <thead>
+        <tr>
+          <th>Child Name</th>
+          <th>Vaccine Name</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Aarav</td>
+          <td>BCG Vaccine</td>
+          <td>12 May 2024</td>
+          <td><span class="status-badge completed">Completed</span></td>
+        </tr>
+        <tr>
+          <td>Aarav</td>
+          <td>Polio Vaccine</td>
+          <td>28 Jun 2024</td>
+          <td><span class="status-badge completed">Completed</span></td>
+        </tr>
+        <tr>
+          <td>Aarav</td>
+          <td>Hepatitis B</td>
+          <td>15 Dec 2024</td>
+          <td><span class="status-badge completed">Completed</span></td>
+        </tr>
+        <tr>
+          <td>Aarav</td>
+          <td>MMR Vaccine</td>
+          <td>15 Jul 2026</td>
+          <td><span class="status-badge pending">Pending</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
